@@ -1,0 +1,72 @@
+{
+ "whoosh-fast-soft": {
+  "sync": 0.099,
+  "lufs": -24,
+  "desc": "A quick, gentle puff of air with a soft edge and no weight."
+ },
+ "whoosh-medium-soft": {
+  "sync": 0.229,
+  "lufs": -24,
+  "desc": "A smooth, gentle sweep of air that rises and fades without an edge."
+ },
+ "impact-heavy-firm": {
+  "sync": 0.011,
+  "lufs": -19,
+  "desc": "A deep, weighty knock: a heavy object landing on a wooden floor."
+ },
+ "impact-light-firm": {
+  "sync": 0.011,
+  "lufs": -25,
+  "desc": "A light wooden tap: a small object set down on a table."
+ },
+ "impact-medium-firm": {
+  "sync": 0.012,
+  "lufs": -22,
+  "desc": "A solid knock: a medium-sized object landing on wood."
+ },
+ "writing-pen-write": {
+  "sync": 0,
+  "lufs": -27,
+  "desc": "A pen on paper, writing a word or two."
+ },
+ "writing-pencil-draw": {
+  "sync": 0,
+  "lufs": -26,
+  "desc": "A pencil on paper, drawing a few long strokes."
+ },
+ "foley-card-touch": {
+  "sync": 0.01,
+  "lufs": -24,
+  "desc": "A stiff card set down: a short, crisp tack."
+ },
+ "foley-fabric-slide": {
+  "sync": 0.006,
+  "lufs": -25,
+  "desc": "A cloth swish, soft and airy."
+ },
+ "foley-paper-slide": {
+  "sync": 0.006,
+  "lufs": -25,
+  "desc": "Paper sliding across a desk: a soft, dry hiss."
+ },
+ "foley-wood-touch": {
+  "sync": 0.012,
+  "lufs": -24,
+  "desc": "A knuckle knock on wood."
+ },
+ "props-page-turn": {
+  "sync": 0,
+  "lufs": -26,
+  "desc": "A page turning: lifted at the corner, swung over and falling flat."
+ },
+ "tone-ding-low": {
+  "sync": 0,
+  "lufs": -23,
+  "desc": "A small bell's clear ding (G, low)."
+ },
+ "tone-ding-mid": {
+  "sync": 0,
+  "lufs": -23,
+  "desc": "A small bell's clear ding (C, middle)."
+ }
+}
